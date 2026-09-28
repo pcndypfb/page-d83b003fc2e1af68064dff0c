@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://m.xinganjob.cn/sitemap.xml

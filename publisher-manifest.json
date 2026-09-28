@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "4983eb3cebba47ab58b1f800",
+  "owner": "pcndypfb",
+  "repo": "page-d83b003fc2e1af68064dff0c",
+  "title": "大哥云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d83b003fc2e1af68064dff0c",
+      "a": "大哥云",
+      "b": "",
+      "entity": "大哥云",
+      "brand": "大哥云",
+      "separator": "",
+      "path": "index.html",
+      "hash": "5cc8fdcefbc530356985bd51f26f3f26cdb34aca01dee3b61401ea5dd55a2e52",
+      "content": {
+        "keyword1": "大哥云",
+        "keyword2": "",
+        "primary_entity": "大哥云",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "大哥云提供专业VPN网络加速服务，助力您畅享高速稳定的上网体验。支持多种客户端下载和机场订阅。",
+          "AI_DESCRIPTION": "大哥云提供专业VPN网络加速服务，助力您畅享高速稳定的上网体验。支持多种客户端下载和机场订阅。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        :root {\n            --cream: #f8f5f0;\n            --forest: #2E8B57;\n        }\n        * { margin:0; padding:0; box-sizing:border-box; }\n        body {\n            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n            background-color: var(--cream);\n            color: #333;\n            line-height: 1.6;\n        }\n        nav {\n            background: white;\n            padding: 1rem;\n            position: sticky;\n            top: 0;\n            z-index: 10;\n        }\n        nav ul {\n            display: flex;\n            justify-content: center;\n            list-style: none;\n        }\n        nav a {\n            color: var(--forest);\n            text-decoration: none;\n            margin: 0 1rem;\n        }\n        header {\n            background: linear-gradient(to right, #f8f5f0, #e8f5e9);\n            padding: 3rem 1rem;\n            text-align: center;\n        }\n        h1 {\n            color: var(--forest);\n            font-size: 2.5rem;\n            margin-bottom: 1rem;\n        }\n        main {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 2rem 1rem;\n        }\n        section {\n            margin-bottom: 3rem;\n        }\n        h2 {\n            color: var(--forest);\n            font-size: 1.8rem;\n            margin-bottom: 1.5rem;\n            border-bottom: 2px solid var(--forest);\n            padding-bottom: 0.5rem;\n        }\n        h3 {\n            color: #444;\n            font-size: 1.4rem;\n            margin-bottom: 1rem;\n        }\n        ul, ol {\n            padding-left: 1.5rem;\n        }\n        li {\n            margin-bottom: 0.8rem;\n        }\n        .step {\n            background: white;\n            padding: 1.5rem;\n            border-radius: 8px;\n            margin-bottom: 1rem;\n            box-shadow: 0 2px 5px rgba(0,0,0,0.1);\n        }\n        details {\n            background: white;\n            margin-bottom: 1rem;\n            border-radius: 8px;\n            overflow: hidden;\n        }\n        summary {\n            padding: 1rem;\n            font-weight: bold;\n            cursor: pointer;\n            background: #f0f7f0;\n        }\n        summary:hover {\n            background: #e8f5e9;\n        }\n        footer {\n            background: #2E8B57;\n            color: white;\n            padding: 2rem;\n            text-align: center;\n        }\n        @media (max-width: 768px) {\n            h1 { font-size: 2rem; }\n            nav ul { flex-direction: column; }\n        }\n    </style>\n\n\n    <main>\n        <nav>\n            <ul>\n                <li><a href=\"#intro\">关于我们</a></li>\n                <li><a href=\"#steps\">使用步骤</a></li>\n                <li><a href=\"#plans\">套餐选择</a></li>\n                <li><a href=\"#clients\">客户端下载</a></li>\n                <li><a href=\"#faq\">FAQ</a></li>\n            </ul>\n        </nav>\n        <header>\n            <h1>大哥云</h1>\n            <p>专业VPN加速器 | 客户端下载与加速服务</p>\n        </header>\n        <section id=\"intro\">\n            <h2>关于大哥云</h2>\n            <p>大哥云是一款专注于网络加速的品牌，提供稳定高效的VPN服务，帮助用户畅享更快的全球网络访问体验。</p>\n        </section>\n        <section id=\"use-cases\">\n            <h2>使用场景</h2>\n            <ul>\n                <li>在线视频和直播平台</li>\n                <li>在线游戏和实时竞技</li>\n                <li>远程办公和团队协作</li>\n                <li>海外内容访问与解锁</li>\n            </ul>\n        </section>\n        <section id=\"steps\">\n            <h2>使用步骤</h2>\n            <ol>\n                <li class=\"step\">访问官网下载最新客户端版本</li>\n                <li class=\"step\">根据您的设备选择合适版本安装</li>\n                <li class=\"step\">创建账号并登录</li>\n                <li class=\"step\">选择加速节点连接网络</li>\n                <li class=\"step\">享受高速稳定加速服务</li>\n            </ol>\n        </section>\n        <section id=\"plans\">\n            {{PLANS_HTML}}\n        </section>\n        <section id=\"clients\">\n            {{CLIENTS_HTML}}\n        </section>\n        <section id=\"faq\">\n            <h2>常见问题</h2>\n            <details>\n                <summary>大哥云是什么？</summary>\n                <p>大哥云是一款专业的网络加速品牌，提供VPN服务和加速器功能。</p>\n            </details>\n            <details>\n                <summary>如何获得客户端？</summary>\n                <p>通过官网或相关平台下载最新客户端。</p>\n            </details>\n            <details>\n                <summary>支持机场订阅吗？</summary>\n                <p>大哥云支持机场订阅，让用户轻松接入加速网络。</p>\n            </details>\n            <details>\n                <summary>流量如何保障？</summary>\n                <p>每月提供对应套餐的极速流量。</p>\n            </details>\n            <details>\n                <summary>如何获取技术支持？</summary>\n                <p>根据套餐级别提供不同级别的工单支持。</p>\n            </details>\n        </section>\n    </main>\n    <footer>\n        <p>© 2024 大哥云 所有权利保留 | 加速服务</p>\n    </footer>\n\n",
+          "hash": "7362366e9abb27333088a5d47412c62410a55e29f7aa93a8e7fcc280907ee4ff",
+          "seo": {
+            "title": "大哥云 - VPN加速器 客户端下载 官网",
+            "keywords": "大哥云, VPN加速器, 客户端下载, 机场, 网络加速",
+            "description": "大哥云提供专业VPN网络加速服务，助力您畅享高速稳定的上网体验。支持多种客户端下载和机场订阅。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xinganjob.cn",
+    "host": "m.xinganjob.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "xinganjob.cn",
+      "url": "https://xinganjob.cn/",
+      "label": "飞数(Flyint)",
+      "apex": "xinganjob.cn",
+      "kind": null,
+      "identity": "qh6b3qjke/page-92bad6249ceec9c6b4327412"
+    },
+    {
+      "host": "qcwle.cn",
+      "url": "https://qcwle.cn/",
+      "label": "大哥云",
+      "apex": "qcwle.cn",
+      "kind": null,
+      "identity": "eqjcuwagpuk/page-73a106389d0927af8ed8376b"
+    },
+    {
+      "host": "qiandad.cn",
+      "url": "https://qiandad.cn/",
+      "label": "大哥云",
+      "apex": "qiandad.cn",
+      "kind": null,
+      "identity": "qqeeuqvba/page-138ceb817b5a6a48fc6c4ba7"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "b0009f898b49f98815566bd753f17cd78bcf0cc1a199298a20cb59a6ea4c9f09",
+    "sitemap.xml": "c5427521dc5f34218774b1be20a77914f9a78ffc678db91db2ba80d9fc472e58",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "947b45efee6030edf983eb53cfc3577ed50efa9021ca0947b4411df1a94e507d",
+    "robots.txt": "773d2779e0b792241004b25fb164a4d96d0f4fdcc9da846dc8c6d6148b5ef902",
+    "d650a88e45f68169f7a272a452157a66.txt": "a63cf4705c5d1168e65d99637dad83aa9998589bd2062fcea8398e8fe9ae6771"
+  },
+  "revision": "04326107dd15dd108bfb41630d839eff607f084afb66ba78af9bbf003070bade"
+}
